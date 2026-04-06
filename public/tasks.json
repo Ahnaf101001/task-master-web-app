@@ -1,0 +1,202 @@
+[
+    {
+        "id": 1,
+        "name": "Walking",
+        "duration": "30 minutes",
+        "sets": 1,
+        "type": "Low-impact",
+        "difficulty": "Easy",
+        "description": "A simple yet effective exercise that involves brisk walking. It's low-impact and suitable for all fitness levels.",
+        "Exp": 50
+    },
+    {
+        "id": 2,
+        "name": "Swimming",
+        "duration": "45 minutes",
+        "sets": 1,
+        "type": "Full body",
+        "difficulty": "Medium",
+        "description": "Swimming engages various muscle groups and provides a full-body workout. It's a great cardiovascular exercise with moderate difficulty.",
+        "Exp": 100
+    },
+    {
+        "id": 3,
+        "name": "Cycling",
+        "duration": "1 hour",
+        "sets": 1,
+        "type": "Cardio",
+        "difficulty": "Easy",
+        "description": "Cycling is a low-impact exercise that improves cardiovascular health and strengthens leg muscles. It's suitable for all ages.",
+        "Exp": 60
+    },
+    {
+        "id": 4,
+        "name": "Yoga",
+        "duration": "45 minutes",
+        "sets": 1,
+        "type": "Flexibility",
+        "difficulty": "Easy",
+        "description": "Yoga focuses on flexibility, strength, and relaxation. It involves various poses and breathing exercises to improve physical and mental well-being.",
+        "Exp": 55
+    },
+    {
+        "id": 5,
+        "name": "Jogging",
+        "duration": "30 minutes",
+        "sets": 1,
+        "type": "Cardio",
+        "difficulty": "Medium",
+        "description": "Jogging is a classic cardiovascular exercise that improves endurance and burns calories. It's more intense than walking and suitable for moderate fitness levels.",
+        "Exp": 80
+    },
+    {
+        "id": 6,
+        "name": "Strength Training",
+        "duration": "45 minutes",
+        "sets": 3,
+        "type": "Resistance",
+        "difficulty": "Medium",
+        "description": "Strength training involves using resistance to build muscle strength and endurance. It can include exercises with free weights, machines, or body weight.",
+        "Exp": 90
+    },
+    {
+        "id": 7,
+        "name": "Pilates",
+        "duration": "1 hour",
+        "sets": 1,
+        "type": "Core",
+        "difficulty": "Medium",
+        "description": "Pilates focuses on core strength, flexibility, and overall body awareness. It involves precise movements and controlled breathing.",
+        "Exp": 85
+    },
+    {
+        "id": 8,
+        "name": "Jump Rope",
+        "duration": "15 minutes",
+        "sets": 3,
+        "type": "Cardio",
+        "difficulty": "Medium",
+        "description": "Jumping rope is a high-intensity cardiovascular exercise that improves coordination, agility, and endurance. It's a challenging workout that burns calories quickly.",
+        "Exp": 80
+    },
+    {
+        "id": 9,
+        "name": "Tai Chi",
+        "duration": "30 minutes",
+        "sets": 1,
+        "type": "Low-impact",
+        "difficulty": "Easy",
+        "description": "Tai Chi is a gentle form of exercise that focuses on slow, flowing movements and deep breathing. It promotes relaxation, balance, and overall well-being.",
+        "Exp": 55
+    },
+    {
+        "id": 10,
+        "name": "Dancing",
+        "duration": "45 minutes",
+        "sets": 1,
+        "type": "Cardio",
+        "difficulty": "Easy",
+        "description": "Dancing is a fun and energetic way to get fit. It improves cardiovascular health, coordination, and mood.",
+        "Exp": 70
+    },
+    {
+        "id": 11,
+        "name": "Hiking",
+        "duration": "2 hours",
+        "sets": 1,
+        "type": "Cardio",
+        "difficulty": "Medium",
+        "description": "Hiking involves walking on trails or in natural environments, providing both physical exercise and exposure to nature. It's a great way to improve cardiovascular fitness while enjoying the outdoors.",
+        "Exp": 95
+    },
+    {
+        "id": 12,
+        "name": "Kickboxing",
+        "duration": "1 hour",
+        "sets": 1,
+        "type": "Full body",
+        "difficulty": "Hard",
+        "description": "Kickboxing combines martial arts techniques with high-intensity cardio. It's a challenging workout that improves strength, agility, and endurance.",
+        "Exp": 120
+    },
+    {
+        "id": 13,
+        "name": "Rock Climbing",
+        "duration": "1.5 hours",
+        "sets": 1,
+        "type": "Strength",
+        "difficulty": "Hard",
+        "description": "Rock climbing is a full-body workout that challenges strength, endurance, and problem-solving skills. It requires focus, technique, and physical strength to ascend rock walls or cliffs.",
+        "Exp": 130
+    },
+    {
+        "id": 14,
+        "name": "Zumba",
+        "duration": "1 hour",
+        "sets": 1,
+        "type": "Cardio",
+        "difficulty": "Medium",
+        "description": "Zumba is a dance-based fitness program that combines Latin and international music with dance movements. It's a fun and effective way to improve cardiovascular health and burn calories.",
+        "Exp": 100
+    },
+    {
+        "id": 15,
+        "name": "Rowing",
+        "duration": "30 minutes",
+        "sets": 1,
+        "type": "Cardio",
+        "difficulty": "Medium",
+        "description": "Rowing is a full-body workout that engages muscles in the arms, legs, and core. It's an effective cardiovascular exercise that can be done on a rowing machine or in a boat on water.",
+        "Exp": 90
+    },
+    {
+        "id": 16,
+        "name": "Martial Arts",
+        "duration": "1 hour",
+        "sets": 1,
+        "type": "Full body",
+        "difficulty": "Hard",
+        "description": "Martial arts encompass various combat and self-defense practices, such as karate, judo, and taekwondo. Training involves physical conditioning, technique drills, and sparring.",
+        "Exp": 120
+    },
+    {
+        "id": 17,
+        "name": "Barre",
+        "duration": "45 minutes",
+        "sets": 1,
+        "type": "Strength",
+        "difficulty": "Medium",
+        "description": "Barre workouts blend elements of ballet, Pilates, and yoga to strengthen muscles, improve flexibility, and enhance posture.",
+        "Exp": 95
+    },
+    {
+        "id": 18,
+        "name": "Gardening",
+        "duration": "1 hour",
+        "sets": 1,
+        "type": "Low-impact",
+        "difficulty": "Easy",
+        "description": "Gardening involves various physical activities such as digging, planting, and weeding. It provides moderate exercise and contributes to mental well-being by connecting with nature.",
+        "Exp": 60
+    },
+    {
+        "id": 19,
+        "name": "Skating",
+        "duration": "1 hour",
+        "sets": 1,
+        "type": "Cardio",
+        "difficulty": "Medium",
+        "description": "Skating includes activities like rollerblading or ice skating, offering an enjoyable way to improve balance, coordination, and cardiovascular fitness.",
+        "Exp": 90
+    },
+    {
+        "id": 20,
+        "name": "Skiing",
+        "duration": "2 hours",
+        "sets": 1,
+        "type": "Cardio",
+        "difficulty": "Hard",
+        "description": "Skiing is a winter sport that provides a full-body workout, particularly targeting the legs and core muscles. It requires balance, coordination, and endurance to navigate downhill slopes.",
+        "Exp": 140
+    }
+]
