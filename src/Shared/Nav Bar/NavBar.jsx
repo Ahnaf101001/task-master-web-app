@@ -13,60 +13,63 @@ const NavBar = () => {
         logOut().catch(error => console.error(error));
     };
 
+    const linkClass = ({ isActive }) =>
+        `flex items-center gap-1 text-xl ${isActive ? "text-cyan-400" : "text-white"} hover:text-cyan-400`;
+
     const NavLinks = (
         <>
-            <NavLink to='/'>
-                <li className="text-xl text-white decoration-none hover:text-cyan-400 flex items-center gap-1">
-                    <a className="flex items-center gap-1"><GoHome /> Home</a>
-                </li>
-            </NavLink>
-            <NavLink to='/events'>
-                <li className="text-xl text-white decoration-none hover:text-cyan-400">
-                    <a className="flex items-center gap-1"><FaCalendarDay /> Events</a>
-                </li>
-            </NavLink>
-            <NavLink to='/shop'>
-                <li className="text-xl text-white decoration-none hover:text-cyan-400">
-                    <a className="flex items-center gap-1"><MdShoppingCart /> Shop</a>
-                </li>
-            </NavLink>
-            <NavLink to='/tasks'>
-                <li className="text-xl text-white decoration-none hover:text-cyan-400">
-                    <a className="flex items-center gap-1"><FaRunning /> Tasks</a>
-                </li>
-            </NavLink>
+            <li>
+                <NavLink to='/' className={linkClass}>
+                    <GoHome /> Home
+                </NavLink>
+            </li>
+            <li>
+                <NavLink to='/events' className={linkClass}>
+                    <FaCalendarDay /> Events
+                </NavLink>
+            </li>
+            <li>
+                <NavLink to='/shop' className={linkClass}>
+                    <MdShoppingCart /> Shop
+                </NavLink>
+            </li>
+            <li>
+                <NavLink to='/tasks' className={linkClass}>
+                    <FaRunning /> Tasks
+                </NavLink>
+            </li>
             {user && (
                 <>
-                    <NavLink to='/profile'>
-                        <li className="text-xl text-white decoration-none hover:text-cyan-400">
-                            <a className="flex items-center gap-1"><ImProfile /> Profile</a>
-                        </li>
-                    </NavLink>
-                    <NavLink to='/dash_board'>
-                        <li className="text-xl text-white decoration-none hover:text-cyan-400">
-                            <a className="flex items-center gap-1"><MdDashboardCustomize /> Dashboard</a>
-                        </li>
-                    </NavLink>
-                    <NavLink to='/orders'>
-                        <li className="text-xl text-white decoration-none hover:text-cyan-400">
-                            <a className="flex items-center gap-1"><FaShoppingBasket /> Orders</a>
-                        </li>
-                    </NavLink>
+                    <li>
+                        <NavLink to='/profile' className={linkClass}>
+                            <ImProfile /> Profile
+                        </NavLink>
+                    </li>
+                    <li>
+                        <NavLink to='/dash_board' className={linkClass}>
+                            <MdDashboardCustomize /> Dashboard
+                        </NavLink>
+                    </li>
+                    <li>
+                        <NavLink to='/orders' className={linkClass}>
+                            <FaShoppingBasket /> Orders
+                        </NavLink>
+                    </li>
                 </>
             )}
         </>
     );
 
     return (
-        <div className="navbar bg-transparent mb-[100px]">
+        <div className="navbar bg-transparent mb-[60px] sm:mb-[100px]">
             <div className="navbar-start">
                 <div className="dropdown">
-                    <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
+                    <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden text-white">
                         <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h8m-8 6h16" />
                         </svg>
                     </div>
-                    <ul tabIndex={0} className="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
+                    <ul tabIndex={0} className="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-gray-900 rounded-box w-52 gap-1">
                         {NavLinks}
                     </ul>
                 </div>
