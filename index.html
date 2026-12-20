@@ -3,6 +3,26 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Retire any service worker and Cache Storage left on this origin, then
+      // reload once if a worker was controlling the page. TaskMaster uses neither.
+      (function () {
+        if (!('serviceWorker' in navigator)) return;
+        var controlled = Boolean(navigator.serviceWorker.controller);
+        Promise.all([
+          navigator.serviceWorker.getRegistrations().then(function (found) {
+            return Promise.all(found.map(function (worker) { return worker.unregister(); }));
+          }),
+          'caches' in window && caches.keys().then(function (names) {
+            return Promise.all(names.map(function (name) { return caches.delete(name); }));
+          }),
+        ]).then(function () {
+          if (!controlled || sessionStorage.getItem('sw-retired')) return;
+          sessionStorage.setItem('sw-retired', '1');
+          location.reload();
+        }).catch(function () {});
+      })();
+    </script>
     <title>TaskMaster | Train, level up, get rewarded</title>
     <meta name="description" content="TaskMaster turns workouts and daily tasks into XP, streaks and coins you can spend on rewards." />
     <meta name="theme-color" content="#020617" />

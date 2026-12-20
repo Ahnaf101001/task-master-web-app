@@ -13,7 +13,7 @@ const PUBLIC_LINKS = [
 ];
 const MEMBER_LINKS = [
     { to: '/dash_board', label: 'Dashboard' },
-    { to: '/tasks', label: 'Tasks' },
+    { to: '/tasks', label: 'Tasks', also: '/task/' },
     { to: '/challenges', label: 'Challenges' },
     { to: '/shop', label: 'Shop' },
     { to: '/orders', label: 'Inventory' },
@@ -21,7 +21,7 @@ const MEMBER_LINKS = [
     { to: '/events', label: 'Events' },
 ];
 
-const linkClass = ({ isActive }) =>
+const linkClass = (isActive) =>
     `rounded-lg px-3 py-2 font-medium transition-colors ${isActive ? 'bg-teal-400/10 text-teal-300' : 'text-slate-300 hover:text-white'}`;
 
 const Hud = () => {
@@ -63,6 +63,12 @@ const NavBar = () => {
     const [open, setOpen] = useState(false);
     const toggle = useRef(null);
     const links = user ? MEMBER_LINKS : PUBLIC_LINKS;
+
+    const navLinks = links.map(({ to, label, also }) => (
+        <NavLink key={to} to={to} className={({ isActive }) => linkClass(isActive || Boolean(also && pathname.startsWith(also)))}>
+            {label}
+        </NavLink>
+    ));
 
     useEffect(() => setOpen(false), [pathname]);
 
@@ -106,13 +112,13 @@ const NavBar = () => {
                     <span className="heading text-2xl">Task<span className="text-teal-300">Master</span></span>
                 </Link>
                 <div className="ml-6 hidden flex-1 gap-1 lg:flex">
-                    {links.map((link) => <NavLink key={link.to} to={link.to} className={linkClass}>{link.label}</NavLink>)}
+                    {navLinks}
                 </div>
                 <div className="ml-auto flex items-center gap-3">{session}</div>
             </nav>
             {open && (
                 <div id="mobile-menu" className="flex flex-col gap-1 border-t border-white/10 p-3 lg:hidden">
-                    {links.map((link) => <NavLink key={link.to} to={link.to} className={linkClass}>{link.label}</NavLink>)}
+                    {navLinks}
                     {user && (
                         <button type="button" onClick={handleLogOut} className="rounded-lg px-3 py-2 text-left font-medium text-slate-300 hover:text-white sm:hidden">
                             Sign out
