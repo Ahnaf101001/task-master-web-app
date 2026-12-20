@@ -27,3 +27,8 @@ dist-ssr
 .firebase/
 firebase-debug.log
 .firebaserc
+
+# Local environment (keep .env.example)
+.env
+.env.*
+!.env.example

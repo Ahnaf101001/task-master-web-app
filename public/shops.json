@@ -3,7 +3,7 @@
         "id": 1,
         "name": "Nike Men's Running Shoes",
         "brand_name": "Nike",
-        "image": "https://i.ibb.co.com/gF69nLwk/NIKE-REACTX-PEGASUS-TRAIL-5.jpg",
+        "image": "/images/gear/1.webp",
         "price": 99.99,
         "description": "Experience comfort and style with Nike Men's Running Shoes. Perfect for your daily runs or casual wear."
     },
@@ -11,7 +11,7 @@
         "id": 2,
         "name": "Adidas Women's Yoga Mat",
         "brand_name": "Adidas",
-        "image": "https://i.ibb.co.com/kffrk90/81d-1njb-O1-L.jpg",
+        "image": "/images/gear/2.webp",
         "price": 29.99,
         "description": "Achieve balance and flexibility with Adidas Women's Yoga Mat. Designed for comfort and stability during yoga sessions."
     },
@@ -19,7 +19,7 @@
         "id": 3,
         "name": "Under Armour Men's Basketball Shorts",
         "brand_name": "Under Armour",
-        "image": "https://i.ibb.co.com/DDxh0w4D/images.jpg",
+        "image": "/images/gear/3.webp",
         "price": 39.99,
         "description": "Dominate the court with Under Armour Men's Basketball Shorts. Lightweight and breathable fabric for maximum performance."
     },
@@ -27,7 +27,7 @@
         "id": 4,
         "name": "Wilson Tennis Racket",
         "brand_name": "Wilson",
-        "image": "https://i.ibb.co.com/x8myL3S1/Wil-WR085810-U.jpg",
+        "image": "/images/gear/4.webp",
         "price": 79.99,
         "description": "Enhance your tennis game with the Wilson Tennis Racket. Durable construction and superior grip for precise shots."
     },
@@ -35,7 +35,7 @@
         "id": 5,
         "name": "Everlast Boxing Gloves",
         "brand_name": "Everlast",
-        "image": "https://i.ibb.co.com/RkTLPMZ3/ac791b21ffcb87caad8fe8c7b432cfdb-jpg-720x720q80.jpg",
+        "image": "/images/gear/5.webp",
         "price": 49.99,
         "description": "Train like a champion with Everlast Boxing Gloves. Designed for comfort, protection, and performance during boxing sessions."
     },
@@ -43,7 +43,7 @@
         "id": 6,
         "name": "Asics Men's Soccer Cleats",
         "brand_name": "Asics",
-        "image": "https://i.ibb.co.com/VYMS282c/download.jpg",
+        "image": "/images/gear/6.webp",
         "price": 69.99,
         "description": "Excel on the soccer field with Asics Men's Soccer Cleats. Lightweight design for agility and traction on various playing surfaces."
     },
@@ -51,7 +51,7 @@
         "id": 7,
         "name": "Columbia Women's Hiking Boots",
         "brand_name": "Columbia",
-        "image": "https://i.ibb.co.com/tTZdSL4K/images-1.jpg",
+        "image": "/images/gear/7.webp",
         "price": 89.99,
         "description": "Conquer the trails with Columbia Women's Hiking Boots. Waterproof and durable construction for all-day comfort and protection."
     },
@@ -59,7 +59,7 @@
         "id": 8,
         "name": "Rawlings Baseball Bat",
         "brand_name": "Rawlings",
-        "image": "https://i.ibb.co.com/Q7H3ZVbz/images.png",
+        "image": "/images/gear/8.webp",
         "price": 59.99,
         "description": "Hit home runs with Rawlings Baseball Bat. Precision-engineered for maximum power and performance on the baseball diamond."
     },
@@ -67,7 +67,7 @@
         "id": 9,
         "name": "New Balance Men's Running Shorts",
         "brand_name": "New Balance",
-        "image": "https://i.ibb.co.com/YF40bPkS/images-2.jpg",
+        "image": "/images/gear/9.webp",
         "price": 34.99,
         "description": "Stay comfortable during your runs with New Balance Men's Running Shorts. Lightweight and moisture-wicking fabric for optimal performance."
     },
@@ -75,7 +75,7 @@
         "id": 10,
         "name": "Speedo Women's Swimsuit",
         "brand_name": "Speedo",
-        "image": "https://i.ibb.co.com/bgFMyzYW/images-3.jpg",
+        "image": "/images/gear/10.webp",
         "price": 54.99,
         "description": "Make a splash in the pool with Speedo Women's Swimsuit. Designed for comfort and performance during swimming sessions."
     },
@@ -83,7 +83,7 @@
         "id": 11,
         "name": "Mizuno Volleyball Shoes",
         "brand_name": "Mizuno",
-        "image": "https://i.ibb.co.com/gL4wf2r1/images-4.jpg",
+        "image": "/images/gear/11.webp",
         "price": 24.99,
         "description": "Take your volleyball game to the next level with Mizuno Volleyball Shoes. Superior grip and support for quick movements on the court."
     },
@@ -91,7 +91,7 @@
         "id": 12,
         "name": "Puma Men's Golf Clubs Set",
         "brand_name": "Puma",
-        "image": "https://i.ibb.co.com/7NXbPDHs/s-l1200.jpg",
+        "image": "/images/gear/12.webp",
         "price": 199.99,
         "description": "Hit the greens in style with Puma Men's Golf Clubs Set. Complete set for golfers of all skill levels."
     },
@@ -99,7 +99,7 @@
         "id": 13,
         "name": "Nike Women's Tennis Skirt",
         "brand_name": "Nike",
-        "image": "https://i.ibb.co.com/gFbYB0Fj/images-5.jpg",
+        "image": "/images/gear/13.webp",
         "price": 44.99,
         "description": "Stay cool and comfortable on the tennis court with Nike Women's Tennis Skirt. Stylish and functional design for enhanced performance."
     },
@@ -107,7 +107,7 @@
         "id": 14,
         "name": "Adidas Men's Track Jacket",
         "brand_name": "Adidas",
-        "image": "https://i.ibb.co.com/fGLDHddT/81k-YMLQU-NL-AC-SL1500.jpg",
+        "image": "/images/gear/14.webp",
         "price": 79.99,
         "description": "Warm up in style with Adidas Men's Track Jacket. Lightweight and breathable fabric for optimal comfort before and after workouts."
     },
@@ -115,7 +115,7 @@
         "id": 15,
         "name": "Under Armour Women's Leggings",
         "brand_name": "Under Armour",
-        "image": "https://i.ibb.co.com/yc2LsbfD/UA-1309631.jpg",
+        "image": "/images/gear/15.webp",
         "price": 49.99,
         "description": "Push your limits with Under Armour Women's Leggings. Compression fit for support and comfort during intense workouts."
     },
@@ -123,7 +123,7 @@
         "id": 16,
         "name": "Wilson Football",
         "brand_name": "Wilson",
-        "image": "https://i.ibb.co.com/zTvLYkGt/images-6.jpg",
+        "image": "/images/gear/16.webp",
         "price": 19.99,
         "description": "Score touchdowns with Wilson Football. Durable construction for consistent performance on the gridiron."
     },
@@ -131,7 +131,7 @@
         "id": 17,
         "name": "Everlast Boxing Punching Bag",
         "brand_name": "Everlast",
-        "image": "https://i.ibb.co.com/yBZ7n8sd/images-7.jpg",
+        "image": "/images/gear/17.webp",
         "price": 99.99,
         "description": "Train like a champion with Everlast Boxing Punching Bag. Heavy-duty construction for intense workouts and practice sessions."
     },
@@ -139,7 +139,7 @@
         "id": 18,
         "name": "Asics Women's Running Shoes",
         "brand_name": "Asics",
-        "image": "https://i.ibb.co.com/8nvb5r6b/images-8.jpg",
+        "image": "/images/gear/18.webp",
         "price": 89.99,
         "description": "Hit the pavement in style with Asics Women's Running Shoes. Cushioned midsole for superior comfort and support."
     },
@@ -147,7 +147,7 @@
         "id": 19,
         "name": "Columbia Men's Winter Jacket",
         "brand_name": "Columbia",
-        "image": "https://r2.easyimg.io/iub6tuhni/19.jpeg",
+        "image": null,
         "price": 149.99,
         "description": "Stay warm and dry in harsh conditions with Columbia Men's Winter Jacket. Waterproof and insulated for cold weather protection."
     },
@@ -155,7 +155,7 @@
         "id": 20,
         "name": "Rawlings Baseball Glove",
         "brand_name": "Rawlings",
-        "image": "https://r2.easyimg.io/zp6et5d99/18.jpeg",
+        "image": null,
         "price": 39.99,
         "description": "Make game-winning catches with Rawlings Baseball Glove. Durable leather construction for superior grip and performance."
     },
@@ -163,7 +163,7 @@
         "id": 21,
         "name": "New Balance Women's Walking Shoes",
         "brand_name": "New Balance",
-        "image": "https://r2.easyimg.io/rgfctai9u/21.jpeg",
+        "image": null,
         "price": 59.99,
         "description": "Take on your daily walks with New Balance Women's Walking Shoes. Comfortable and supportive for long-lasting wear."
     },
@@ -171,7 +171,7 @@
         "id": 22,
         "name": "Speedo Men's Swim Trunks",
         "brand_name": "Speedo",
-        "image": "https://r2.easyimg.io/tdntbq9g5/22.jpeg",
+        "image": null,
         "price": 34.99,
         "description": "Dive into the pool with confidence in Speedo Men's Swim Trunks. Quick-drying fabric and comfortable fit for all-day comfort."
     },
@@ -179,7 +179,7 @@
         "id": 23,
         "name": "Mizuno Softball Bat",
         "brand_name": "Mizuno",
-        "image": "https://r2.easyimg.io/qmmqt6ulx/23.jpeg",
+        "image": null,
         "price": 69.99,
         "description": "Hit home runs with Mizuno Softball Bat. Lightweight design for maximum power and control at the plate."
     },
@@ -187,7 +187,7 @@
         "id": 24,
         "name": "Puma Women's Training Shoes",
         "brand_name": "Puma",
-        "image": "https://r2.easyimg.io/vgtx2rvwa/24.jpeg",
+        "image": null,
         "price": 79.99,
         "description": "Crush your workouts in Puma Women's Training Shoes. Lightweight and responsive for agility and speed during training sessions."
     },
@@ -195,7 +195,7 @@
         "id": 25,
         "name": "Nike Men's Soccer Jersey",
         "brand_name": "Nike",
-        "image": "https://r2.easyimg.io/6zlxz8og9/25.jpeg",
+        "image": null,
         "price": 49.99,
         "description": "Score goals in style with Nike Men's Soccer Jersey. Breathable fabric for cool comfort on the field."
     },
@@ -203,7 +203,7 @@
         "id": 26,
         "name": "Adidas Women's Track Pants",
         "brand_name": "Adidas",
-        "image": "https://r2.easyimg.io/kjrkz0dy1/26.jpeg",
+        "image": null,
         "price": 59.99,
         "description": "Warm up before workouts with Adidas Women's Track Pants. Soft fabric and tapered fit for comfort and style."
     },
@@ -211,7 +211,7 @@
         "id": 27,
         "name": "Under Armour Men's Golf Polo",
         "brand_name": "Under Armour",
-        "image": "https://r2.easyimg.io/8zkcl3qwe/27.jpeg",
+        "image": null,
         "price": 39.99,
         "description": "Tee off in style with Under Armour Men's Golf Polo. Moisture-wicking fabric for dry comfort on the golf course."
     },
@@ -219,7 +219,7 @@
         "id": 28,
         "name": "Wilson Tennis Balls",
         "brand_name": "Wilson",
-        "image": "https://r2.easyimg.io/uq8shgp5i/28.jpeg",
+        "image": null,
         "price": 14.99,
         "description": "Serve aces with Wilson Tennis Balls. Durable construction for consistent bounce and performance on the tennis court."
     },
@@ -227,7 +227,7 @@
         "id": 29,
         "name": "Everlast Boxing Hand Wraps",
         "brand_name": "Everlast",
-        "image": "https://r2.easyimg.io/pfrbb0ty2/29.jpeg",
+        "image": null,
         "price": 9.99,
         "description": "Protect your hands during training with Everlast Boxing Hand Wraps. Elastic fabric for a secure fit and wrist support."
     },
@@ -235,7 +235,7 @@
         "id": 30,
         "name": "Asics Women's Volleyball Shorts",
         "brand_name": "Asics",
-        "image": "https://r2.easyimg.io/0zuy6yd77/30.jpeg",
+        "image": null,
         "price": 29.99,
         "description": "Stay comfortable on the court with Asics Women's Volleyball Shorts. Moisture-wicking fabric for cool, dry performance."
     }

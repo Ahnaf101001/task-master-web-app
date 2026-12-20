@@ -8,7 +8,7 @@
         "startTime": "09:00",
         "endTime": "16:00",
         "description": "Join us at Central Park for an adrenaline-packed day of daring jumps and breathtaking stunts at the Parkour Challenge 2024.",
-        "imageURL": "https://i.ibb.co.com/LdqGr5XM/Partner-Parkour-Website-Cover.jpg"
+        "imageURL": "/images/event-1.webp"
     },
     {
         "id": 2,
@@ -19,7 +19,7 @@
         "startTime": "10:00",
         "endTime": "18:00",
         "description": "Experience the urban jungle like never before at the Downtown Arena where freestyle athletes will showcase their skills in an electrifying competition.",
-        "imageURL": "https://i.ibb.co.com/svkJPqkB/parkour.jpg"
+        "imageURL": "/images/event-2.webp"
     },
     {
         "id": 3,
@@ -30,6 +30,6 @@
         "startTime": "08:00",
         "endTime": "15:00",
         "description": "Take on the urban landscape and sprint through the iconic Metropolitan Plaza in this thrilling race against time, pushing your limits in the Cityscape Sprint event.",
-        "imageURL": "https://i.ibb.co.com/mpQg7Wj/28367885.jpg"
+        "imageURL": null
     }
 ]
